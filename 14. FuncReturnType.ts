@@ -1,10 +1,12 @@
 
 
+
 /*
 
 🔹 1. What is a function return type?
 
 The return type tells TypeScript what kind of value a function will return.
+
 This helps catch errors early because TypeScript will complain if you try to return the wrong type.
 
 ---------------------------------------------
